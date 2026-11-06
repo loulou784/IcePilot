@@ -1,0 +1,29 @@
+# KiCad
+*-backups/
+.history/
+*.kicad_prl
+fp-info-cache
+_autosave-*
+*.lck
+~*
+
+# FPGA build output
+fpga/build/
+*.json
+*.asc
+*.bin
+!fpga/golden/*.bin
+*.vcd
+*.fst
+
+# Generated register headers
+regmap/gen/out/
+
+# OS / editors
+.DS_Store
+.vscode/
+*.swp
+
+# QNX SDP files and licences must never be committed
+.qnx/
+*.lic

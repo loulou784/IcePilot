@@ -1,0 +1,4 @@
+[submodule "firmware/ardupilot"]
+	path = firmware/ardupilot
+	url = https://github.com/loulou784/ardupilot.git
+	branch = qnx

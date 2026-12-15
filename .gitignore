@@ -1,4 +1,4 @@
-# KiCad
+# KiCad backups / local state
 *-backups/
 .history/
 *.kicad_prl
@@ -6,24 +6,14 @@ fp-info-cache
 _autosave-*
 *.lck
 ~*
+*.rpt
 
-# FPGA build output
-fpga/build/
-*.json
-*.asc
-*.bin
-!fpga/golden/*.bin
-*.vcd
-*.fst
-
-# Generated register headers
-regmap/gen/out/
+# Fabrication outputs (JLCPCB plugin: gerbers, BOM/CPL, part DB)
+jlcpcb/
+*.csv
+*.zip
 
 # OS / editors
 .DS_Store
 .vscode/
 *.swp
-
-# QNX SDP files and licences must never be committed
-.qnx/
-*.lic
